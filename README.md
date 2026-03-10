@@ -20,7 +20,7 @@ A forensic file analysis and integrity monitoring tool for detecting anomalous f
 ./analyzer_go /path/to/scan
 
 # With filters
-./analyzer_go /path --php --js
+./analyzer_go /path --php --js --html
 ```
 
 ## License
